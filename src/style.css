@@ -9,14 +9,22 @@ body {
 #root {
   min-height: 100vh;
   display: grid;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto 1fr auto;
 }
 
-.site-header {
+.site-header,
+.site-footer {
   padding: 1rem 1.5rem;
   background: #172554;
   color: #fff;
+}
+
+.site-header {
   font-weight: 600;
+}
+
+.site-footer {
+  text-align: center;
 }
 
 main {
