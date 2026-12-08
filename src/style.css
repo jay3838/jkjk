@@ -1,11 +1,27 @@
 body {
   margin: 0;
   min-height: 100vh;
-  display: grid;
-  place-items: center;
   background: #eff6ff;
   color: #172554;
   font-family: system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.site-header {
+  padding: 1rem 1.5rem;
+  background: #172554;
+  color: #fff;
+  font-weight: 600;
+}
+
+main {
+  display: grid;
+  place-items: center;
 }
 
 h1 {

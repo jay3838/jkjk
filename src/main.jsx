@@ -1,12 +1,16 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
+import Header from './Header.jsx';
 import './style.css';
 
 function App() {
   return (
-    <main>
-      <h1>Hello, React!</h1>
-    </main>
+    <>
+      <Header />
+      <main>
+        <h1>Hello, React!</h1>
+      </main>
+    </>
   );
 }
 
